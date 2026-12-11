@@ -1,0 +1,19 @@
+Package: mainuan-aparencia
+Version: 2.0.0
+Architecture: all
+Maintainer: Mainuan <mainuan@localhost>
+Section: kde
+Priority: optional
+Depends: python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, dbus-bin | dbus, qt6-svg-plugins, qml6-module-org-kde-kirigami, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Recommends: knewstuff-dialog, qml6-module-org-kde-newstuff, python3-pyside6.qtwidgets, python3-pyside6.qtsvg, plasma-workspace, sddm, kde-config-sddm, libkf6kcmutils-bin, systemd, pkexec | policykit-1, pipewire-bin | pulseaudio-utils
+Description: Mainuan appearance settings
+ Customize KDE Plasma in one place. Switch the system theme between light and
+ dark (with the matching Mainuan wallpaper), pick the accent colour and visual
+ style, choose among nine desktop layouts (including macOS and Windows 11
+ styles that only change panels) and manage the desktop wallpaper.
+ .
+ Also includes appearance menus: global themes, colours, application and
+ Plasma styles, window decorations, sounds, icons, cursors, window behaviour,
+ desktop effects, start-up screens, the login screen (Plasma Login Manager) and
+ the authentication screen (SDDM), with previews as in System Settings. The
+ window follows the system light/dark mode and the language follows the system.
